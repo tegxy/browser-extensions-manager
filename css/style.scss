@@ -1,0 +1,13 @@
+@import "font";
+@import "variables";
+@import "reset";
+body {
+  background: var(--light-background);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "NotoVariable", sans-serif;
+}
+@import "wrapper";
+@import "logo-bar";
+@import "extension";

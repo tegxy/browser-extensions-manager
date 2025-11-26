@@ -1,0 +1,33 @@
+.extension {
+  display: flex;
+  flex-direction: column;
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+
+    .states {
+      min-width: 15rem;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    button {
+      border-radius: 0.75rem;
+      border: none;
+      background-color: var(--Neutral-0);
+      padding: 0.3rem 1rem;
+      box-shadow: 0 0 0.75rem hsla(0, 0%, 0%, 0.12);
+    }
+
+    button:hover {
+      cursor: pointer;
+      background-color: var(--Red-700);
+      color: var(--Neutral-0);
+    }
+
+    button:focus {
+      outline: 0.12rem solid var(--Red-700);
+    }
+  }
+}
